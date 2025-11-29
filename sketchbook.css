@@ -1,0 +1,106 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background-image: url(images/leaves.gif);
+}
+
+/* .container {
+  margin:auto;
+  text-align: center;
+  color:black;
+} */
+
+.scroll-box {
+    width: 500px;
+    height: 700px;
+    overflow: auto;
+    border: 1px solid #000000;
+    margin: auto;
+    z-index: 2;
+}
+
+/* #bingsu{
+  position: absolute;
+  left: 310px;
+  z-index: 2;
+}
+
+#konata{
+  position: absolute;
+  top: 420px;
+  left: 480px;
+  z-index: 2;
+}
+
+#toad{
+  position: absolute;
+  top: 60px;
+  left: 150px;
+  z-index: 2;
+}
+
+#astroboy{
+  position: absolute;
+  top: 60px;
+  left: 450px;
+  z-index: 2;
+}
+
+
+#paint{
+  position: absolute;
+  top: 230px;
+  left: 220px;
+  z-index: 2;
+} 
+
+#ic{
+  position: absolute;
+  top: 320px;
+  left: 390px;
+  z-index: 2;
+}
+
+#rila{
+  position: absolute;
+  top: 420px;
+  left: 220px;
+  z-index: 2;
+}
+
+#dog{
+  position: absolute;
+  top: 200px; 
+  left: 450px; 
+  z-index: 2;
+} 
+
+#cake{
+  position: absolute;
+  top: 270px; 
+  left: 440px; 
+  z-index: 2;
+} 
+
+#julius{
+  position: absolute;
+  top: 480px; 
+  left: 370px; 
+  z-index: 2;
+}  */
+
+#center{
+  position: absolute;
+  transform: translate(-50%);
+  width: 1000px;
+  height: 700px;
+  margin-top: 30px;
+  z-index: -1;
+}
+
+/* #centerdiv{
+  width: 400px;
+  margin: auto;
+  padding-top: 40px;
+  text-align: left;
+} */
